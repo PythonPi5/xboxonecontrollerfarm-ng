@@ -1,0 +1,6 @@
+{
+  "name": "xbox_controller_app",
+  "display_name": "Xbox Controller App",
+  "description": "Control the buggy with an Xbox controller via CAN bus",
+  "exec_cmd": "./entry.sh"
+}
